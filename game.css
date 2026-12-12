@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  text-align: center;
+  background: #17152B;
+  color: #E9E5F5;
+  
+    min-height:100vh;
+    display: flex;
+    flex-direction: column;
+}
+header, footer {
+  background: #292442;
+  padding: 15px;
+}
+
+header {
+  border-bottom: 6px solid #A78BFA;
+}
+
+header h1 {
+  color: #F0ABFC;
+  font-size: 50px;
+}
+
+nav a, nav button {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 16px;
+  background: #A78BFA;
+  color: #17152B;
+  text-decoration: none;
+  border: 0;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;  
+}
+
+main {
+  padding: 25px;
+  flex: 1;
+}
+
+button {
+  margin: 6px;
+  padding: 12px 22px;
+  font-size: 17px;
+  font-weight: bold;
+  font-family: inherit;
+  background: #ffd23f;
+  color: #160b38;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+button:hover, nav a:hover {
+  background: #F0ABFC;
+}
+
+.card {
+  display: inline-block;
+  width: 190px;
+  padding: 22px;
+  margin: 12px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #160b38;
+  text-decoration: none;
+  border: 5px solid white;
+  border-radius: 12px;
+  box-shadow: 0 8px 0 #160b38;
+}
+
+.card:hover {
+  border-color: #ff4f9a;
+}
+
+.icon {
+  display: block;
+  font-size: 65px;
+}
+
+.yellow { background: #F0ABFC; }
+.pink { background: #A78BFA; }
+.blue { background: #45D6B5; }
+.green { background: #45D6B5; }
+.orange { background: #F0ABFC; }
+.purple { background: #A78BFA; }
+
+form, .rules, #winnerList {
+  max-width: 480px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #292442;
+  color: #E9E5F5;
+  border-radius: 20px;
+}
+
+#scoreForm {
+  max-width: 1100px;
+  background: #292442;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 9px;
+  box-sizing: border-box;
+  border: 2px solid #aaa;
+  border-radius: 8px;
+}
+
+.rules {
+  text-align: left;
+  padding-left: 45px;
+  line-height: 2;
+}
+
+.player {
+  display: inline-block;
+  width: 200px;
+  margin: 10px;
+  padding: 15px;
+  background: #393253;
+  color: #E9E5F5;
+  border-top: 10px solid #A78BFA;
+  border-radius: 20px;
+}
+input:focus {
+  outline: none;
+  border-color: #A78BFA;
+}
+
+.error { color: red; }
+.success { color: #9be564; font-size: 25px; font-weight: bold; }
+
+@media (max-width: 600px) {
+  header h1 { font-size: 30px; }
+  .card { width: 80%; }
+  .player { width: 80%; }
+}

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Game Night - Game</title>
+  <link rel="stylesheet" href="game.css">
+</head>
+<body data-page="game">
+  <header>
+    <h1>🎮 Game Night 🎲</h1>
+    <nav id="menu">
+      <a href="home.html">Home</a>
+      <a href="indoor.html">Indoor</a>
+      <a href="outdoor.html">Outdoor</a>
+      <a href="lucky.html">Lucky Pick</a>
+      <button onclick="logout()">Log out</button>
+    </nav>
+  </header>
+
+  <main>
+    <h2 id="gameName">Game</h2>
+    <h3>How to play</h3>
+      <ol id="ludo" class="rules">        
+      <li>Each player picks a colour and takes 4 tokens.</li>        
+      <li>Roll a 6 to bring a token out.</li>      
+      <li>Move your token by the number on the dice.</li>      
+      <li>Land on an opponent to send it back home (except on safe squares).</li>        
+      <li>The first to bring all 4 tokens home wins.</li>      
+    </ol>      
+    <ol id="carrom" class="rules">        
+      <li>Place the pieces in the centre of the board.</li>        
+      <li>Take turns flicking the striker from your side.</li>        
+      <li>Pocket the pieces of your colour.</li>        
+      <li>Cover the red queen by pocketing one of your pieces right after it.</li>        
+      <li>The side that clears its pieces first wins the board.</li>      
+    </ol>      
+    <ol id="chess" class="rules">        
+      <li>Set up the board with a light square on each player's right.</li>        
+      <li>White moves first.</li>        
+      <li>Each type of piece moves in its own way.</li>        
+      <li>Protect your king when it is in check.</li>        
+      <li>Checkmate the other king to win. For the score, write 1 for the winner and 0 for the loser.</li>     
+    </ol>      
+    <ol id="snakes" class="rules">       
+    <li>Put every token at the start.</li>        
+    <li>Take turns rolling the dice and moving.</li>        
+    <li>Climb up if you land at the bottom of a ladder.</li>        
+    <li>Slide down if you land on a snake's head.</li>        
+    <li>The first to reach the last square wins.</li>      
+  </ol>      
+  <ol id="charades" class="rules">        
+    <li>Make two teams.</li>        
+    <li>One player gets a secret word or film name.</li>       
+    <li>Act it out without speaking.</li>        
+    <li>The team guesses before time runs out.</li>        
+    <li>Each correct guess is 1 point.</li>      
+  </ol>      
+  <ol id="cricket" class="rules">        
+    <li>Make two teams and toss a coin.</li>        
+    <li>One team bats while the other bowls and fields.</li>        
+    <li>The batter hits the ball and runs to score.</li>        
+    <li>A batter can be bowled, caught or run out.</li>        
+    <li>The team with more runs wins.</li>      
+  </ol>      
+  <ol id="football" class="rules">        
+    <li>Make two teams and mark two goals.</li>        
+    <li>Start with a kick-off from the centre.</li>        
+    <li>Move the ball with your feet. Only the goalkeeper may use hands, inside the penalty area.</li>        
+    <li>Score by sending the ball into the other goal.</li>        
+    <li>The team with more goals wins. Use the goals as the score.</li>      
+  </ol>      
+  <ol id="pithu" class="rules">        
+    <li>Stack seven flat stones and make two teams.</li>        
+    <li>One team throws a ball to knock down the stack.</li>        
+    <li>That team then tries to rebuild the stones.</li>        
+    <li>The other team tries to hit them with a soft ball.</li>        
+    <li>Rebuild the stack before being hit to score a point.</li>      
+  </ol>      
+  <ol id="badminton" class="rules">        
+    <li>Stand on opposite sides of the net.</li>        
+    <li>Serve the shuttle underhand.</li>        
+    <li>Hit it back before it touches the ground.</li>        
+    <li>Win a point when your opponent misses or hits it out.</li>        
+    <li>A game is usually played to 21 points.</li>      
+  </ol>      
+  <ol id="hide" class="rules">        
+    <li>Choose one seeker.</li>        
+    <li>The seeker closes their eyes and counts.</li>        
+    <li>Everyone else hides.</li>        
+    <li>The seeker searches for them.</li>        
+    <li>Give points for each round and take turns seeking.</li>      
+  </ol>
+  <h2>🏆 Score Board</h2>
+    <form id="scoreForm">
+      <div class="player" id="block1">
+        <h3>Player / Team 1</h3>
+        <label for="name1">Name:</label>
+        <input type="text" id="name1" required>
+        <label for="score1">Score:</label>
+        <input type="number" id="score1" min="0" required>
+      </div>
+      <div class="player" id="block2">
+        <h3>Player / Team 2</h3>
+        <label for="name2">Name:</label>
+        <input type="text" id="name2" required>
+        <label for="score2">Score:</label>
+        <input type="number" id="score2" min="0" required>
+      </div>
+      
+      <br>
+      <button type="submit">Who won?</button>
+      <p id="result"></p>
+    </form>
+  </main>
+  <footer><p>Game Night | ICT Assignment Project | Fatima Mehmood</p></footer>
+  <script src="game.js"></script>
+</body>
+</html>
